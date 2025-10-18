@@ -1,0 +1,7 @@
+age_avatar_env/
+__pycache__/
+*.pyc
+.vscode/
+*.db
+*.sqlite3
+*.log
